@@ -1,0 +1,1 @@
+@copyright2025 cuma ngide buat project asal.
